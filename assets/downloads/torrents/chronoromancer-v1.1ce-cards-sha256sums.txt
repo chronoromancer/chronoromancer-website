@@ -1,4 +1,0 @@
-4d8163ac0a7239d290425167861f6710187c0d9e6580f39fc8e384de7ff846d5  Chronoromancer-V1.1ce_CARDS-win.zip
-b79c8e3c2fca4858bc2500c3bef07a53753cce0ae3a1b1b872fe9829800c2874  Chronoromancer-V1.1ce_CARDS-pc.zip
-0379fd5666e2c22e4d59f75a234231e662850789f36bcd1ecb49bd68af62b435  Chronoromancer-V1.1ce_CARDS-mac.zip
-887696cef0e4556b4b8bda4743e80e8d46323ebd4dadc8168f1ce1b9fe7cd650  com.chronoromancer.game-1.0-1796052730-release.apk
