@@ -463,6 +463,14 @@ h3 {
     linear-gradient(110deg, rgba(24, 7, 14, 0.97), rgba(8, 12, 23, 0.98));
 }
 
+.pageant-feature--chronocards {
+  border-top-color: rgba(103, 115, 255, 0.32);
+  background:
+    radial-gradient(circle at 16% 48%, rgba(58, 38, 171, 0.26), transparent 38%),
+    radial-gradient(circle at 84% 34%, rgba(78, 155, 255, 0.13), transparent 32%),
+    linear-gradient(110deg, rgba(10, 8, 36, 0.98), rgba(6, 12, 28, 0.98));
+}
+
 .pageant-feature__inner {
   display: grid;
   min-width: 0;
@@ -995,21 +1003,6 @@ a.download-card:hover {
 
 .mirror-actions {
   grid-template-columns: 1fr;
-}
-
-.diagnostic-download-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 24px;
-  align-items: center;
-  margin-top: 16px;
-  border-color: rgba(88, 217, 239, 0.34);
-  background: rgba(18, 38, 55, 0.88);
-}
-
-.diagnostic-download-card .button {
-  justify-self: end;
-  white-space: nowrap;
 }
 
 .mirror-host-note {
@@ -1863,14 +1856,6 @@ a.download-card:hover {
 
   .mirror-platform-grid {
     grid-template-columns: 1fr;
-  }
-
-  .diagnostic-download-card {
-    grid-template-columns: 1fr;
-  }
-
-  .diagnostic-download-card .button {
-    justify-self: stretch;
   }
 
   .qq-qr-link img {

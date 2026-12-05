@@ -1,0 +1,4 @@
+bf92aba367f0a3442034cfbb8e1ba301aad7a8d7b672d579283303915b496d8a  Chronoromancer-V1.2_CHRISTMAS-win.zip
+7bf53ddd89d8fca2fb39dcf115ca562f3a6d84c72ce9b2a0ae1fee21dd1de7e9  Chronoromancer-V1.2_CHRISTMAS-pc.zip
+000f69ca2b599ffb60254f50a6c0e5ca8cd94f4317a97140775b781214d24ae6  Chronoromancer-V1.2_CHRISTMAS-mac.zip
+60612a1bd2a108ebf4ae0a8f63f017cff9a697fd985d9eec8c5f088551bbadf9  com.chronoromancer.game-1.0-1796489872-release.apk
