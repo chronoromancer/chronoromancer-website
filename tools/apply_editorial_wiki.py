@@ -178,6 +178,30 @@ def sync_character_gallery(output, pages, profile_index):
     gallery_path.write_text(str(doc),encoding='utf-8',newline='\n')
 
 
+def apply_chronocards_extension(output:Path,source:Path,maintained:Path)->None:
+    """Carry the self-contained Chrono Cards library through a Wiki import."""
+    descriptor=maintained/'chronocards-extension.json'
+    if not descriptor.is_file():return
+    extension=json.loads(descriptor.read_text(encoding='utf-8'))
+    if source!=output:
+        for relative in extension.get('directories',[]):
+            path=Path(relative)
+            if path.is_absolute() or '..' in path.parts:raise ValueError(relative)
+            if (source/path).is_dir():shutil.copytree(source/path,output/path,dirs_exist_ok=True)
+        for relative in extension.get('files',[])+extension.get('data_files',[]):
+            path=Path(relative)
+            if path.is_absolute() or '..' in path.parts:raise ValueError(relative)
+            (output/path).parent.mkdir(parents=True,exist_ok=True)
+            shutil.copy2(source/path,output/path)
+    sitemap=output/'sitemap.xml'
+    if sitemap.is_file():
+        text=sitemap.read_text(encoding='utf-8')
+        for page in sorted((output/'wiki/chronocards').rglob('*.html')):
+            url='https://chronoromancergame.com/'+page.relative_to(output).as_posix()
+            if url not in text:text=text.replace('</urlset>','  <url><loc>'+url+'</loc></url>\n</urlset>')
+        sitemap.write_text(text,encoding='utf-8',newline='\n')
+
+
 def apply_editorial_wiki(output:Path,source:Path|None=None)->list[str]:
     source=(source or Path(__file__).resolve().parents[1]).resolve()
     output=output.resolve();maintained=source/'editorial/wiki'
@@ -302,6 +326,7 @@ def apply_editorial_wiki(output:Path,source:Path|None=None)->list[str]:
             url='https://chronoromancergame.com/wiki/'+entry['slug']+'.html'
             if url not in text:text=text.replace('</urlset>','  <url><loc>'+url+'</loc></url>\n</urlset>')
         path.write_text(text,encoding='utf-8',newline='\n')
+    apply_chronocards_extension(output,source,maintained)
     sync_character_gallery(output, pages, profile_index)
     return sorted(slugs)
 if __name__=='__main__':

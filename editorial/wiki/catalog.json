@@ -7695,6 +7695,36 @@
         "Coast and hut schedules, fishing conversations, Perception and equipment services.",
         "海岸与小屋日程、钓鱼谈话、感知及装备服务。"
       ]
+    },
+    {
+      "title": "Game Systems:Chrono Cards",
+      "slug": "chronocards",
+      "title_en": "Chrono Cards",
+      "title_zh": "Chrono Cards 卡牌模组",
+      "category": "Game Systems",
+      "source_type": "editorial",
+      "reviewed_at": "2026-12-06",
+      "verified_game_version": "Chrono Cards v0.2.7",
+      "image_count": 6,
+      "screenshot_count": 0,
+      "asset_directories": [
+        "chronocards"
+      ],
+      "summary_en": "Learn the rules, build decks and explore all 1,390 cards and 183 NPC opponents.",
+      "summary_zh": "查清规则、组建牌组，逐张查看 1,390 张卡牌与 183 名 NPC 对手。",
+      "search_terms": [
+        "chronocards",
+        "chrono cards",
+        "Kasey",
+        "card game",
+        "卡牌",
+        "模组",
+        "牌组",
+        "专属",
+        "补充包",
+        "成就",
+        "玩家对战"
+      ]
     }
   ],
   "redirects": [

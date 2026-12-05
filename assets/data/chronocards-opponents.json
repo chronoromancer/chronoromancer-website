@@ -1,0 +1,2750 @@
+{
+  "version": "0.2.7",
+  "opponents": [
+    {
+      "id": "amelia",
+      "name": "Amelia",
+      "href": "opponents/amelia.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/d8c5d0c93ca0577b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "ben_arthur",
+      "name": "Ben Arthur",
+      "href": "opponents/ben-arthur.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/e0b59b12099bf34a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chamella",
+      "name": "Chamella",
+      "href": "opponents/chamella.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/c697cb3ea76066f0-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "christy",
+      "name": "Christy",
+      "href": "opponents/christy.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/83a49be2b43ef870-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "emily",
+      "name": "Emily",
+      "href": "opponents/emily.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/392913deab040298-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "grace",
+      "name": "Grace",
+      "href": "opponents/grace.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/459c7b70dd78ea7a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "href": "opponents/honey.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/6a53ad0dab1ef646-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "joey",
+      "name": "Joey",
+      "href": "opponents/joey.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/f80175e30f05f94e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "kalb",
+      "name": "Kalb",
+      "href": "opponents/kalb.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/8a6b6cf93bb5429d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "katie",
+      "name": "Katie",
+      "href": "opponents/katie.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/605b21ff8d356f52-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "lychee_maid",
+      "name": "Lychee",
+      "href": "opponents/lychee-maid.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/c683336c65cb55c6-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "mindy",
+      "name": "Mindy",
+      "href": "opponents/mindy.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/277ef14a20e4214b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "href": "opponents/poppy.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/4cfedf8bfb61cc93-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "shelly",
+      "name": "Shelly",
+      "href": "opponents/shelly.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/42640925bbb5e2e0-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "sophie",
+      "name": "Sophie",
+      "href": "opponents/sophie.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/492bb70a2bc286c6-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "tiffany",
+      "name": "Tiffany",
+      "href": "opponents/tiffany.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/8210b15b32d6399b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "tobbin",
+      "name": "Tobbin",
+      "href": "opponents/tobbin.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/61f609e9af272550-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie",
+      "href": "opponents/valerie.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/916b2fbf14cf6165-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "wilfred",
+      "name": "Wilfred",
+      "href": "opponents/wilfred.html",
+      "tier": 1,
+      "art": "assets/images/wiki/chronocards/1c577f9d72b2d47b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "aaliyah",
+      "name": "Aaliyah",
+      "href": "opponents/aaliyah.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/4cae6545a16edd27-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "abby",
+      "name": "Abby",
+      "href": "opponents/abby.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/6ffdda4132490e59-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "barric",
+      "name": "Barric",
+      "href": "opponents/barric.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/2f584721979f9f28-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "bella",
+      "name": "Bella",
+      "href": "opponents/bella.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/8edf61621ba5b1ba-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "chef_martha",
+      "name": "Chef Martha",
+      "href": "opponents/chef-martha.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/64291be1b35b40ae-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "cherry",
+      "name": "Cherry",
+      "href": "opponents/cherry.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/e1a2a95044171415-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "href": "opponents/cotton.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/c9fbdd816969ea5e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "dawn",
+      "name": "Dawn",
+      "href": "opponents/dawn.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/9ca7c379ac0aa293-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "hailey",
+      "name": "Hailey",
+      "href": "opponents/hailey.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/0c0f00f4d79f5380-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "jessie",
+      "name": "Jessie",
+      "href": "opponents/jessie.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/ab3ff0d6ff36a8eb-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "jube",
+      "name": "Jube",
+      "href": "opponents/jube.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/f8940c6ddf9a1704-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "href": "opponents/julian.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/ce7cfad4f3f5eafa-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "kent",
+      "name": "Kent",
+      "href": "opponents/kent.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/fdd5d41569564c09-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "marina",
+      "name": "Marina",
+      "href": "opponents/marina.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/be687efbcd839214-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "maryann",
+      "name": "Maryann",
+      "href": "opponents/maryann.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/5fbf926fcfb17613-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "orchid",
+      "name": "Orchid",
+      "href": "opponents/orchid.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/44a3d17ba5c1283f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "rose_arthur",
+      "name": "Rose Arthur",
+      "href": "opponents/rose-arthur.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/656b6c426dc4c533-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "uhura",
+      "name": "Uhura",
+      "href": "opponents/uhura.html",
+      "tier": 2,
+      "art": "assets/images/wiki/chronocards/23d26cf0f5baf38d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "becky",
+      "name": "Becky",
+      "href": "opponents/becky.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/0c07ecd8cd1384f7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "bobo",
+      "name": "Bobo",
+      "href": "opponents/bobo.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/b116f65dcd107fb4-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "brandy",
+      "name": "Brandy",
+      "href": "opponents/brandy.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/67985a3a26031278-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "daphne",
+      "name": "Daphne",
+      "href": "opponents/daphne.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/ea5f2a877b86dc66-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "esperanza",
+      "name": "Esperanza",
+      "href": "opponents/esperanza.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/32d39037d3bb8820-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "jelly",
+      "name": "Jelly",
+      "href": "opponents/jelly.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/cf94b3610d0779f7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "href": "opponents/kimi.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/3a00c7972d7495f2-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "href": "opponents/lily.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/135208acdcc8b88a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "lime_maid",
+      "name": "Lime",
+      "href": "opponents/lime-maid.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/e95951f4214f7714-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "liora",
+      "name": "Liora",
+      "href": "opponents/liora.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/ea2e4eadb0f2c59f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "pepper",
+      "name": "Pepper",
+      "href": "opponents/pepper.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/1beb96afeca884ad-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "ryia",
+      "name": "Ryia",
+      "href": "opponents/ryia.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/86e8caeda93e8e1c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "sandra",
+      "name": "Sandra",
+      "href": "opponents/sandra.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/c13e621fd4af76e9-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "sherry",
+      "name": "Sherry",
+      "href": "opponents/sherry.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/06a42e01b191c354-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "summer",
+      "name": "Summer",
+      "href": "opponents/summer.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/e02dae107769e84c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "talena",
+      "name": "Talena",
+      "href": "opponents/talena.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/5bdb9cff418d0094-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "vardis",
+      "name": "Vardis",
+      "href": "opponents/vardis.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/5c439e3e34612081-sm.webp",
+      "access": {
+        "en": "Normal access; no Friend requirement; no relationship rewards",
+        "zh": "正常进入即可；不要求朋友关系；无关系奖励"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "violet_maid",
+      "name": "Violet",
+      "href": "opponents/violet-maid.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/97ae600014f2908f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "willow",
+      "name": "Willow",
+      "href": "opponents/willow.html",
+      "tier": 3,
+      "art": "assets/images/wiki/chronocards/e4c52b6f0e9750cc-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "andi",
+      "name": "Andi",
+      "href": "opponents/andi.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/42803281808f2fe7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "arnold",
+      "name": "Arnold",
+      "href": "opponents/arnold.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/6d28f425df683cdf-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "br10dr",
+      "name": "BR-10DR",
+      "href": "opponents/br10dr.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/416f148fd77f043c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "diane",
+      "name": "Diane",
+      "href": "opponents/diane.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/d51b5766be9399d8-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "fernando",
+      "name": "Fernando",
+      "href": "opponents/fernando.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/1ca6f717fc9de858-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "holly",
+      "name": "Holly",
+      "href": "opponents/holly.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/b295dbb2aff3ca0b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "isolde",
+      "name": "Isolde",
+      "href": "opponents/isolde.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/a5abf77d631e88b2-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "jennifer",
+      "name": "Jennifer",
+      "href": "opponents/jennifer.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/0401405f73e2cda4-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "kyou",
+      "name": "Kyou",
+      "href": "opponents/kyou.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/ee705c962e0a99ae-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "lucy",
+      "name": "Lucy",
+      "href": "opponents/lucy.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/39b794098bba86f5-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "href": "opponents/lyra.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/ea9025f2f965e5da-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "maggie",
+      "name": "Maggie",
+      "href": "opponents/maggie.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/5fcefbb986a537db-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "mandarin_maid",
+      "name": "Mandarin",
+      "href": "opponents/mandarin-maid.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/3fc55bf22357baad-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "href": "opponents/monk.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/c6df5be9e83fe017-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "portia",
+      "name": "Portia",
+      "href": "opponents/portia.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/caff9dffd271778b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "barnard",
+      "name": "Prince Barnard",
+      "href": "opponents/barnard.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/72a3c7c77ff84cd6-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "rain_maid",
+      "name": "Rain",
+      "href": "opponents/rain-maid.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/2b54f0f7729b6326-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "saline",
+      "name": "Saline",
+      "href": "opponents/saline.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/d321994d892d8687-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "swish",
+      "name": "Swish",
+      "href": "opponents/swish.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/4b0f9a1d5b32c3df-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "zoe",
+      "name": "Zoe",
+      "href": "opponents/zoe.html",
+      "tier": 4,
+      "art": "assets/images/wiki/chronocards/da2a649c72bfb42c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "audrey",
+      "name": "Audrey",
+      "href": "opponents/audrey.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/3f7eae00f339c883-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "ava_and_eva",
+      "name": "Ava & Eva",
+      "href": "opponents/ava-and-eva.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/6fd13462a42ec523-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "bessie",
+      "name": "Bessie",
+      "href": "opponents/bessie.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/dcc3400b8e462d11-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "blinky",
+      "name": "Blinky",
+      "href": "opponents/blinky.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/18a785a0596cc2f8-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "chloe",
+      "name": "Chloe",
+      "href": "opponents/chloe.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/a41212c42e5e3e2d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "href": "opponents/cinnamon.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/bed10e1537e168f0-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "foxy",
+      "name": "Foxy",
+      "href": "opponents/foxy.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/e86d17200ce9fc84-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "gastoff",
+      "name": "Gastoff",
+      "href": "opponents/gastoff.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/19effc467b888dbb-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "gem",
+      "name": "Gem",
+      "href": "opponents/gem.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/115c3d912e35a622-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "jinx",
+      "name": "Jinx",
+      "href": "opponents/jinx.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/399abe329cf82c68-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "kasumi",
+      "name": "Kasumi",
+      "href": "opponents/kasumi.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/95e165b43a85ebe9-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "keira",
+      "name": "Keira",
+      "href": "opponents/keira.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/00a4f43756865c04-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "kristen",
+      "name": "Kristen",
+      "href": "opponents/kristen.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/baf7d9656c13285d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "kupie",
+      "name": "Kupie",
+      "href": "opponents/kupie.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/aa6043f3fbf5ab08-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "nerida",
+      "name": "Nerida",
+      "href": "opponents/nerida.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/0f62e6758bcfe370-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx",
+      "href": "opponents/nyx.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/5199ca6762477fd4-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "onyx_maid",
+      "name": "Onyx",
+      "href": "opponents/onyx-maid.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/c42340516c67cd20-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "pixel",
+      "name": "Pixel",
+      "href": "opponents/pixel.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/74fd56fc8c4c7aa3-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "silas",
+      "name": "Silas",
+      "href": "opponents/silas.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/f4469108088f567d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "tinsel",
+      "name": "Tinsel",
+      "href": "opponents/tinsel.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/1cf18de2e33b235d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "vespa",
+      "name": "Vespa",
+      "href": "opponents/vespa.html",
+      "tier": 5,
+      "art": "assets/images/wiki/chronocards/a9561c74a98650d7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "akira",
+      "name": "Akira",
+      "href": "opponents/akira.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/344ffa3ece2fbcb2-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "annette",
+      "name": "Annette",
+      "href": "opponents/annette.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/d81dc3c626da8d3f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "arachne",
+      "name": "Arachne",
+      "href": "opponents/arachne.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/3a192cfa8a7c8664-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "archie",
+      "name": "Archie",
+      "href": "opponents/archie.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/f34830317cd3add1-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "cid",
+      "name": "Cid",
+      "href": "opponents/cid.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/977bdc1578180af7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "elara",
+      "name": "Elara",
+      "href": "opponents/elara.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/1074abcb1b9a57ac-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "href": "opponents/ginger.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/db6d35e95f3b0d0a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "href": "opponents/jade.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/0b788946bceb3c2d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "kasey",
+      "name": "Kasey",
+      "href": "opponents/kasey.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/95f68747ff296d54-sm.webp",
+      "access": {
+        "en": "Introduction complete; Friend or higher",
+        "zh": "完成初见；朋友或以上"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "king_graham",
+      "name": "King Graham",
+      "href": "opponents/king-graham.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/ad65e1257e758409-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "kitty",
+      "name": "Kitty",
+      "href": "opponents/kitty.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/9234c4f1c4fca99c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "kuro",
+      "name": "Kuro",
+      "href": "opponents/kuro.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/77ac1ebb840cfdd3-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "lord_chamberlain",
+      "name": "Lord Chamberlain",
+      "href": "opponents/lord-chamberlain.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/4c94ddccef55b5e9-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "miki",
+      "name": "Miki",
+      "href": "opponents/miki.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/4f3ca0c63a0062f4-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "momosagi",
+      "name": "Momosagi",
+      "href": "opponents/momosagi.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/5da22ce2af07195c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "rachel",
+      "name": "Rachel",
+      "href": "opponents/rachel.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/dfedc678f893905e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "robin",
+      "name": "Robin",
+      "href": "opponents/robin.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/91fe01ee27abd478-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "sabrina",
+      "name": "Sabrina",
+      "href": "opponents/sabrina.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/7d76c57d1973029a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "sashimi",
+      "name": "Sashimi",
+      "href": "opponents/sashimi.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/cc74190727afe793-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "sonia",
+      "name": "Sonia",
+      "href": "opponents/sonia.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/9897d59f92890df6-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "whiskers",
+      "name": "Whiskers",
+      "href": "opponents/whiskers.html",
+      "tier": 6,
+      "art": "assets/images/wiki/chronocards/3a0628f7467d6d4b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "aimy",
+      "name": "AIMy",
+      "href": "opponents/aimy.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/11f7a1e71779a060-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "bayne",
+      "name": "Bayne",
+      "href": "opponents/bayne.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/ac9d1753785bc311-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "beku",
+      "name": "Beku",
+      "href": "opponents/beku.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/0ee7b5fc596cb29d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "bellavia",
+      "name": "Bellavia",
+      "href": "opponents/bellavia.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/026af7b94c8ab901-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chamel",
+      "name": "Chamel",
+      "href": "opponents/chamel.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/f691c80bdcda71d0-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chrysalia",
+      "name": "Chrysalia",
+      "href": "opponents/chrysalia.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/a87e489e8b0b2cd9-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "diedra",
+      "name": "Diedra",
+      "href": "opponents/diedra.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/1c919f6695153aea-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "gruff",
+      "name": "Gruff",
+      "href": "opponents/gruff.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/670dbd81f2682421-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "kurenai",
+      "name": "Kurenai",
+      "href": "opponents/kurenai.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/da4c4639af1c433a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "lindia",
+      "name": "Lindia",
+      "href": "opponents/lindia.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/2ba83eb199fe26e7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "myriss",
+      "name": "Myriss",
+      "href": "opponents/myriss.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/2e437a51f2894cab-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "noella",
+      "name": "Noella",
+      "href": "opponents/noella.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/e68e43b4c7b80b65-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "pixie",
+      "name": "Pixie",
+      "href": "opponents/pixie.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/3e24b11940ef182f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "poison",
+      "name": "Poison",
+      "href": "opponents/poison.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/bf2fb255e6899469-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "sabbath",
+      "name": "Sabbath",
+      "href": "opponents/sabbath.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/d44a86bc3de2161c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "href": "opponents/terra.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/142cfe34d2adf3d4-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "theneas",
+      "name": "Theneas",
+      "href": "opponents/theneas.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/34d42735799d60ee-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "torea",
+      "name": "Torea",
+      "href": "opponents/torea.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/70b367de47c8185e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "vera",
+      "name": "Vera",
+      "href": "opponents/vera.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/125910e3382c9d60-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "voss",
+      "name": "Voss",
+      "href": "opponents/voss.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/69790953cdb7ee4a-sm.webp",
+      "access": {
+        "en": "Normal access; no Friend requirement; no relationship rewards",
+        "zh": "正常进入即可；不要求朋友关系；无关系奖励"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "yrsa",
+      "name": "Yrsa",
+      "href": "opponents/yrsa.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/4e9261e5ace5f306-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "zosia",
+      "name": "Zosia",
+      "href": "opponents/zosia.html",
+      "tier": 7,
+      "art": "assets/images/wiki/chronocards/92290f4317bfe22f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "href": "opponents/aria.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/0036d19a24875620-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "artemis",
+      "name": "Artemis",
+      "href": "opponents/artemis.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/77edf633571b4746-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "azariel",
+      "name": "Azariel",
+      "href": "opponents/azariel.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/9f1ac30330c422ae-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "cressida",
+      "name": "Cressida",
+      "href": "opponents/cressida.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/7476d64b8819fdee-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "epom",
+      "name": "Epom",
+      "href": "opponents/epom.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/5e9e80d6b438a1d8-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Innovation · +2 Technology",
+        "zh": "革新 · +2 科技"
+      }
+    },
+    {
+      "id": "friday",
+      "name": "Friday",
+      "href": "opponents/friday.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/172a0a6472b60c0f-sm.webp",
+      "access": {
+        "en": "Halloween mod, Friend or higher; normal access",
+        "zh": "万圣节模组、朋友或以上；仍需正常进入"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "gandon",
+      "name": "Gandon",
+      "href": "opponents/gandon.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/6d4730156496dc42-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "helsa",
+      "name": "Helsa",
+      "href": "opponents/helsa.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/d7849ad4ae0466da-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "lilu",
+      "name": "Lilu",
+      "href": "opponents/lilu.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/d1bd5af1c7dc7397-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "maize",
+      "name": "Maize",
+      "href": "opponents/maize.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/a1c3187994e2c9ea-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "morrie",
+      "name": "Morrie",
+      "href": "opponents/morrie.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/fc4484d1046a9c91-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "neena",
+      "name": "Neena",
+      "href": "opponents/neena.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/29434a45f70b6498-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "href": "opponents/nova.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/e16e2fa15c761e21-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "raven",
+      "name": "Raven",
+      "href": "opponents/raven.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/803efb3a8e0abb63-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "rei",
+      "name": "Rei",
+      "href": "opponents/rei.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/99cbeadc6b87c22e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "riki",
+      "name": "Riki",
+      "href": "opponents/riki.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/85b864e8d1cd3a1d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "ruxandra",
+      "name": "Ruxandra",
+      "href": "opponents/ruxandra.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/65404ee5c8b282c7-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "saber",
+      "name": "Saber",
+      "href": "opponents/saber.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/589fb7f5620ff36c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "href": "opponents/shadow.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/7b6f31aa716b4888-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "tinker",
+      "name": "Tinker",
+      "href": "opponents/tinker.html",
+      "tier": 8,
+      "art": "assets/images/wiki/chronocards/79e1fc4667a7701e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Cyber Elite · +1 Housing / +1 Technology",
+        "zh": "赛博精英 · +1 住房 / +1 科技"
+      }
+    },
+    {
+      "id": "anthrax",
+      "name": "Anthrax",
+      "href": "opponents/anthrax.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/ac4da00736362734-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    },
+    {
+      "id": "arestes",
+      "name": "Arestes",
+      "href": "opponents/arestes.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/68962c30022e6204-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "aziza",
+      "name": "Aziza",
+      "href": "opponents/aziza.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/c20909e146b7617b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "carmilla",
+      "name": "Carmilla",
+      "href": "opponents/carmilla.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/fea23e61bdabd95d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "coradio",
+      "name": "Coradio",
+      "href": "opponents/coradio.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/68575b8ef231ca0b-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "href": "opponents/ember.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/7056924515c9d05e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "evangeline",
+      "name": "Evangeline",
+      "href": "opponents/evangeline.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/37440d81ad534711-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "href": "opponents/ghost.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/708453dfc48ae303-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Skirmish · +1 Barracks / +1 Energy",
+        "zh": "突袭 · +1 兵营 / +1 能量"
+      }
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "href": "opponents/glitch.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/1b5d20c8d06e4a37-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Innovation · +2 Technology",
+        "zh": "革新 · +2 科技"
+      }
+    },
+    {
+      "id": "lillian",
+      "name": "Lillian",
+      "href": "opponents/lillian.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/ac2dee73cad0a627-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "melanthe",
+      "name": "Melanthe",
+      "href": "opponents/melanthe.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/f16e4dd109b1cbfb-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "harlequin",
+      "name": "Motley",
+      "href": "opponents/harlequin.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/c3931245ed5bd800-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "muramasa",
+      "name": "Muramasa",
+      "href": "opponents/muramasa.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/ba366711fed6a0b3-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "nyxara",
+      "name": "Nyxara",
+      "href": "opponents/nyxara.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/d89a5ee82543939e-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "sashina",
+      "name": "Sashina",
+      "href": "opponents/sashina.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/c2937973deacb8bc-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "seraph",
+      "name": "Seraph",
+      "href": "opponents/seraph.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/1cbcf4d3cef1ce22-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "valkyra",
+      "name": "Valkyra",
+      "href": "opponents/valkyra.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/6c0892f612248f93-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Spellcraft · +2 Energy",
+        "zh": "咒术 · +2 能量"
+      }
+    },
+    {
+      "id": "vixen",
+      "name": "Vixen",
+      "href": "opponents/vixen.html",
+      "tier": 9,
+      "art": "assets/images/wiki/profiles/vixen.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "zodiac",
+      "name": "Zodiac",
+      "href": "opponents/zodiac.html",
+      "tier": 9,
+      "art": "assets/images/wiki/chronocards/0bd6e2a5de35399a-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chime",
+      "name": "Chime",
+      "href": "opponents/chime.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/9e55af102c10e2f3-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "mittens",
+      "name": "Mittens",
+      "href": "opponents/mittens.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/d5f226a2c25acd9c-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "sylwithe",
+      "name": "Sylwithe",
+      "href": "opponents/sylwithe.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/a792c15090b56d8d-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "void",
+      "name": "VOID",
+      "href": "opponents/void.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/7884856690ec4e8f-sm.webp",
+      "access": {
+        "en": "Friend or higher; normal location and schedule",
+        "zh": "朋友或以上；按正常地点与日程出现"
+      },
+      "theme": {
+        "en": "Mechanized · +1 Barracks / +1 Technology",
+        "zh": "机械化 · +1 兵营 / +1 科技"
+      }
+    }
+  ]
+}

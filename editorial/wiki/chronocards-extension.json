@@ -1,0 +1,13 @@
+{
+  "directories": [
+    "wiki/chronocards"
+  ],
+  "files": [
+    "assets/css/chronocards-wiki.css",
+    "assets/js/chronocards-wiki.js"
+  ],
+  "data_files": [
+    "assets/data/chronocards-cards.json",
+    "assets/data/chronocards-opponents.json"
+  ]
+}

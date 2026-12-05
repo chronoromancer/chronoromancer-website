@@ -1,0 +1,107 @@
+.chrono-wiki .wiki-page-hero{padding-bottom:1.5rem}
+.chrono-wiki .chrono-lead{max-width:56rem;font-size:1.08rem;line-height:1.8;color:#cad4df}
+.chrono-wiki .chrono-version{color:#93a7ba;font-size:.83rem;margin-top:1.25rem}
+.chrono-wiki .chrono-subnav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.5rem;border-top:1px solid #293342;padding-top:1.1rem}
+.chrono-wiki .chrono-subnav a{padding:.4rem .68rem;border:1px solid transparent;border-radius:6px;font-size:.84rem;color:#b7c8da;text-decoration:none}
+.chrono-wiki .chrono-subnav a:hover,.chrono-wiki .chrono-subnav a[aria-current]{background:#14242e;color:#69d8ed;border-color:#2d5864}
+.chrono-wiki .wiki-source-content>section{scroll-margin-top:6rem;margin-bottom:2.8rem}
+.chrono-wiki .wiki-source-content>section>h2{padding-bottom:.6rem;border-bottom:1px solid #2b3442}
+.chrono-wiki .wiki-article{min-width:0;overflow-wrap:anywhere}
+.chrono-wiki .wiki-article h2{font-family:inherit;font-size:clamp(1.4rem,2.6vw,1.7rem);line-height:1.6}
+.chrono-wiki .wiki-article h3{font-family:inherit}
+.chrono-wiki .wiki-article p,.chrono-wiki .wiki-article li,.chrono-wiki .wiki-article dd{line-height:1.85}
+.chrono-wiki [lang=zh-CN]{line-break:auto;word-break:normal}
+.chrono-wiki .chrono-table-wrap{overflow-x:auto;margin:1.2rem 0;border:1px solid #293848;border-radius:10px;background:#0c121c;max-width:100%;overscroll-behavior-x:contain}
+.chrono-wiki .chrono-table-wrap table{width:100%;border-collapse:collapse;margin:0;font-size:.9rem;background:transparent}
+.chrono-wiki .chrono-table-wrap th{background:#14202e;color:#c8e2ef;font-weight:650;text-align:left;white-space:normal;min-width:4rem}
+.chrono-wiki .chrono-table-wrap th,.chrono-wiki .chrono-table-wrap td{border:0;border-bottom:1px solid #25303e;padding:.75rem .85rem;vertical-align:top}
+.chrono-wiki .chrono-table-wrap tr:last-child td{border-bottom:0}
+.chrono-wiki .chrono-table-wrap tbody tr:nth-child(even){background:#111a26}
+.chrono-wiki .chrono-table-wrap caption{padding:.8rem;background:#172635;color:#e6d19b;text-align:left;font-weight:650}
+.chrono-wiki .chrono-table-wrap td:first-child{color:#cbd8e8}
+.chrono-wiki .chrono-note{background:#112531;border-left:3px solid #55d6ec;padding:.9rem 1.1rem;margin:1.3rem 0;border-radius:0 8px 8px 0;font-size:.92rem;line-height:1.8;color:#c3dfeb}
+.chrono-wiki .chrono-details{margin:1.2rem 0;background:#0d1722;border:1px solid #304154;border-radius:10px;padding:0 1rem}
+.chrono-wiki .chrono-details>summary{cursor:pointer;padding:1rem .2rem;color:#a3e7f1;font-weight:600;line-height:1.6}
+.chrono-wiki .chrono-details[open]{padding-bottom:.75rem}
+.chrono-wiki .chrono-details>summary:hover{color:#fff}
+.chrono-wiki .chrono-rules{white-space:normal;background:#111e2a;border-left:3px solid #d3b06f;border-radius:0 8px 8px 0;padding:1rem 1.2rem;color:#dde4ee;line-height:1.9;margin:1.2rem 0;font-size:.97rem}
+.chrono-wiki .chrono-card-reference{display:grid;grid-template-columns:minmax(160px,.8fr) minmax(230px,1.3fr);gap:1.3rem;align-items:start}
+.chrono-wiki .chrono-card-reference figure{margin:1.2rem 0;position:sticky;top:6rem;padding:.8rem;background:radial-gradient(ellipse at top,#1c3246,#0d1520 70%);border:1px solid #354555;border-radius:12px;text-align:center}
+.chrono-wiki .chrono-card-art{max-height:400px;max-width:100%;width:auto;height:auto;object-fit:contain;display:block;margin:auto}
+.chrono-wiki .chrono-card-reference img.chrono-card-art{width:auto;height:auto}
+.chrono-wiki figcaption{font-size:.76rem;color:#91a6b9;line-height:1.65;margin-top:.8rem}
+.chrono-wiki .chrono-portrait{width:44px;height:44px;flex:0 0 44px;object-fit:cover;border:1px solid #3a4f62;border-radius:7px;background:#101b28}
+.chrono-wiki .wiki-source-content img.chrono-portrait{width:44px;height:44px}
+.chrono-wiki .chrono-person{display:inline-flex;align-items:center;gap:.6rem;vertical-align:middle;max-width:100%;text-decoration:none}
+.chrono-wiki .chrono-people{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.6rem;margin:1rem 0 1.8rem}
+.chrono-wiki .chrono-people .chrono-person{background:#111f2c;border:1px solid #293b4d;padding:.5rem;border-radius:9px;font-size:.88rem}
+.chrono-wiki .chrono-people .chrono-person:hover{border-color:#51c5dc}
+.chrono-wiki .chrono-alias{display:block;font-size:.76rem;color:#93a6ba;margin-top:.3rem}
+.chrono-wiki .chrono-opponent-intro{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.chrono-wiki .chrono-opponent-intro>.chrono-person{flex-direction:column;font-size:1.25rem}
+.chrono-wiki .chrono-opponent-intro>.chrono-person img{width:112px;height:112px;flex-basis:112px;border-radius:10px}
+.chrono-wiki .wiki-source-content .chrono-opponent-intro img.chrono-portrait{width:112px;height:112px}
+.chrono-wiki .chrono-deck-link{display:flex;gap:.65rem;align-items:center;min-width:140px;text-decoration:none}
+.chrono-wiki .chrono-deck-thumb{width:42px;height:53px;object-fit:contain;background:#172230;flex:0 0 42px;border-radius:4px}
+.chrono-wiki .wiki-source-content img.chrono-deck-thumb{width:42px;height:53px}
+.chrono-wiki .chrono-related{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:.8rem}
+.chrono-wiki .chrono-related a{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.5rem;background:#111d2b;border:1px solid #2c4052;border-radius:10px;padding:.8rem;font-size:.85rem;text-decoration:none}
+.chrono-wiki .chrono-related img{height:95px;width:100%;object-fit:contain}
+.chrono-wiki .chrono-home-feature{display:grid;grid-template-columns:1.25fr 1fr;gap:1.5rem;align-items:center}
+.chrono-wiki .chrono-feature-art{display:flex;align-items:center;justify-content:center;gap:.6rem;min-width:0;padding:1rem 0}
+.chrono-wiki .chrono-feature-art a{display:flex;align-items:center;justify-content:center;max-width:33%;min-width:0;min-height:120px;padding:.6rem;background:linear-gradient(140deg,#223548,#101823);border:1px solid #52616d;border-radius:10px;box-shadow:0 9px 20px #0005}
+.chrono-wiki .chrono-feature-art a:nth-child(1){transform:rotate(-7deg) translateY(10px)}
+.chrono-wiki .chrono-feature-art a:nth-child(3){transform:rotate(7deg) translateY(10px)}
+.chrono-wiki .chrono-feature-art img{height:130px;width:100%;object-fit:contain}
+.chrono-wiki .chrono-stat-row{display:flex;gap:1.4rem;flex-wrap:wrap;margin:1.3rem 0}
+.chrono-wiki .chrono-stat-row span{font-size:.8rem;color:#9ab0c4;display:flex;flex-direction:column;gap:.2rem}
+.chrono-wiki .chrono-stat-row strong{font-size:1.55rem;color:#e4ce9b;font-weight:650}
+.chrono-wiki .chrono-primary-link{display:inline-block;border:1px solid #409db0;border-radius:7px;padding:.65rem 1rem;background:#103444;color:#91e3f1;text-decoration:none;font-weight:600}
+.chrono-wiki .chrono-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1.4rem 0}
+.chrono-wiki .chrono-guide-grid>a{padding:1.2rem;background:linear-gradient(135deg,#14212f,#0d1521);border:1px solid #2f4053;border-radius:11px;text-decoration:none;transition:border-color .15s,background .15s}
+.chrono-wiki .chrono-guide-grid>a:hover{border-color:#54cadf;background:#142a39}
+.chrono-wiki .chrono-guide-number{font-size:.74rem;letter-spacing:.12em;color:#6da6bb}
+.chrono-wiki .chrono-guide-grid h3{font-size:1.06rem;margin:.5rem 0;color:#e1e8f0}
+.chrono-wiki .chrono-guide-grid p{font-size:.86rem;color:#a7bacd;margin:.5rem 0 0}
+.chrono-wiki .chrono-library-links{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem}
+.chrono-wiki .chrono-library-links>a{display:flex;flex-direction:column;gap:.5rem;border:1px solid #31465b;background:#101e2c;border-radius:9px;padding:1rem;text-decoration:none}
+.chrono-wiki .chrono-library-links span{font-size:1.5rem;color:#e1ce9c}
+.chrono-wiki .chrono-browser{margin:2rem 0 2.5rem;scroll-margin-top:6rem}
+.chrono-wiki .chrono-controls{padding:1.1rem;background:#10202c;border:1px solid #31465a;border-radius:11px;display:flex;align-items:end;flex-wrap:wrap;gap:.8rem}
+.chrono-wiki .chrono-controls label{display:flex;flex-direction:column;gap:.35rem;flex:1 1 115px;min-width:0;color:#b4cadc;font-size:.8rem}
+.chrono-wiki .chrono-controls label:first-child{flex-basis:100%}
+.chrono-wiki .chrono-controls input[type=search],.chrono-wiki .chrono-controls select{display:block;box-sizing:border-box;width:100%;min-height:42px;border:1px solid #446075;border-radius:6px;padding:.5rem .65rem;background:#09121d;color:#e7eff8;font:inherit;font-size:.94rem}
+.chrono-wiki .chrono-controls .chrono-check{flex-direction:row;align-items:center;min-height:42px;flex:0 1 auto;font-size:.84rem;gap:.4rem}
+.chrono-wiki .chrono-check input{width:17px;height:17px;accent-color:#53d5ec}
+.chrono-wiki .chrono-controls button,.chrono-wiki .chrono-pagination button{font:inherit;font-size:.86rem;border:1px solid #456479;border-radius:6px;background:#142c3d;color:#c5e6ef;padding:.6rem .85rem;cursor:pointer}
+.chrono-wiki .chrono-controls button:hover,.chrono-wiki .chrono-pagination button:hover:not(:disabled){background:#20506a}
+.chrono-wiki .chrono-result-count{color:#a3bbce;font-size:.86rem;margin:1.1rem 0}
+.chrono-wiki .chrono-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.chrono-wiki .chrono-result-card{display:flex;flex-direction:column;border:1px solid #2d4255;border-radius:11px;background:linear-gradient(145deg,#142131,#0d1521);overflow:hidden;text-decoration:none;min-width:0;color:inherit}
+.chrono-wiki .chrono-result-card:hover{border-color:#57cfe6;box-shadow:0 0 0 1px #57cfe633}
+.chrono-wiki .chrono-result-card .chrono-result-art{height:144px;padding:.8rem;background:radial-gradient(ellipse at center,#24394b,#101b28);display:flex;align-items:center;justify-content:center}
+.chrono-wiki .chrono-result-card img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
+.chrono-wiki .chrono-result-copy{padding:.9rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.chrono-wiki .chrono-result-type{color:#73c6dd;font-size:.72rem;font-weight:600;letter-spacing:.02em}
+.chrono-wiki .chrono-result-card h3{font-size:.98rem;line-height:1.5;margin:0;color:#e4edf5}
+.chrono-wiki .chrono-result-card p{font-size:.77rem;color:#9eb5c9;margin:0;line-height:1.65}
+.chrono-wiki .chrono-result-card .chrono-result-rule{font-size:.78rem;color:#c1d1df;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chrono-wiki .chrono-result-card .chrono-result-open{color:#6fd6eb;font-size:.77rem;margin-top:auto;padding-top:.5rem}
+.chrono-wiki .chrono-pagination{display:flex;align-items:center;justify-content:center;gap:1rem;padding:1.4rem 0;flex-wrap:wrap;font-size:.85rem;color:#b0c5d8}
+.chrono-wiki .chrono-pagination button:disabled{opacity:.4;cursor:default}
+.chrono-wiki .chrono-empty{grid-column:1/-1;padding:2rem;border:1px dashed #465d71;border-radius:10px;color:#b7c9db;text-align:center}
+.chrono-wiki .chrono-directory{columns:2;padding-left:1.3rem;font-size:.88rem}
+.chrono-wiki .chrono-directory li{break-inside:avoid;padding:.15rem 0}
+.chrono-wiki .chrono-pack-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.chrono-wiki .chrono-pack-gallery figure{margin:0;padding:.7rem;border:1px solid #38485b;border-radius:9px;background:#10202d;text-align:center}
+.chrono-wiki .chrono-pack-gallery img{width:100%;height:180px;object-fit:contain;border:0}
+.chrono-wiki .chrono-pack-gallery figcaption{font-size:.82rem;color:#c9d8e6}
+.chrono-wiki .chrono-pack-gallery strong{display:block;color:#e4ca90}
+.chrono-wiki .chrono-achievement-seal{width:90px!important;height:90px!important;object-fit:contain;border:0!important;margin:1rem auto}
+.chrono-wiki :focus-visible{outline:2px solid #80e9ff;outline-offset:4px}
+.chrono-wiki [hidden]{display:none!important}
+@media(min-width:1280px){.chrono-wide .wiki-reading-layout{grid-template-columns:180px minmax(0,1fr)}.chrono-wide .wiki-article{max-width:100%}.chrono-wide .chrono-results{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:980px){.chrono-wiki .chrono-home-feature{grid-template-columns:1fr 1fr}.chrono-wiki .chrono-card-reference{grid-template-columns:minmax(150px,.8fr) minmax(250px,1.4fr)}.chrono-wiki .chrono-results{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.chrono-wiki .chrono-home-feature{grid-template-columns:1fr}.chrono-wiki .chrono-feature-art{justify-content:flex-start;max-width:360px}.chrono-wiki .chrono-guide-grid{grid-template-columns:1fr}.chrono-wiki .chrono-library-links{grid-template-columns:repeat(2,1fr)}.chrono-wiki .chrono-card-reference{grid-template-columns:1fr}.chrono-wiki .chrono-card-reference figure{position:static;max-width:310px;width:100%;box-sizing:border-box;margin:1rem auto 0}.chrono-wiki .chrono-card-art{max-height:300px}.chrono-wiki .chrono-results{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}.chrono-wiki .chrono-result-card .chrono-result-art{height:115px;padding:.5rem}.chrono-wiki .chrono-result-copy{padding:.7rem}.chrono-wiki .chrono-result-card h3{font-size:.9rem}.chrono-wiki .chrono-directory{columns:1}.chrono-wiki .chrono-subnav{gap:.2rem}.chrono-wiki .chrono-subnav a{font-size:.78rem;padding:.35rem .5rem}.chrono-wiki .chrono-table-wrap th,.chrono-wiki .chrono-table-wrap td{padding:.65rem .6rem}.chrono-wiki .chrono-people{grid-template-columns:repeat(2,minmax(0,1fr))}.chrono-wiki .chrono-people .chrono-person{font-size:.8rem;gap:.4rem}.chrono-wiki .chrono-stat-row{gap:1.5rem}.chrono-wiki .chrono-controls{padding:.8rem}.chrono-wiki .chrono-controls label{flex-basis:90px}.chrono-wiki .chrono-controls button{flex:1}.chrono-wiki .chrono-opponent-intro{gap:1rem}}
+@media(prefers-reduced-motion:reduce){.chrono-wiki *{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:620px){.chrono-wiki .chrono-pack-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.chrono-wiki .chrono-pack-gallery img{height:150px}}
