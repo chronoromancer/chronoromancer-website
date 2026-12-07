@@ -483,6 +483,14 @@ h3 {
     linear-gradient(110deg, rgba(10, 8, 36, 0.98), rgba(6, 12, 28, 0.98));
 }
 
+.pageant-feature--wildheart {
+  border-top-color: rgba(216, 173, 69, 0.34);
+  background:
+    radial-gradient(circle at 16% 48%, rgba(35, 121, 76, 0.25), transparent 38%),
+    radial-gradient(circle at 84% 34%, rgba(216, 173, 69, 0.13), transparent 32%),
+    linear-gradient(110deg, rgba(7, 29, 22, 0.98), rgba(8, 14, 25, 0.98));
+}
+
 .pageant-feature__inner {
   display: grid;
   min-width: 0;
@@ -517,6 +525,10 @@ h3 {
 
 body.lang-zh .pageant-feature__poster-image--default {
   display: none;
+}
+
+body.lang-zh .pageant-feature__poster--single .pageant-feature__poster-image--default {
+  display: block;
 }
 
 body.lang-zh .pageant-feature__poster-image--zh {
