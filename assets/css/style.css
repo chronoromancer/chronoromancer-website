@@ -220,6 +220,18 @@ h3 {
   box-shadow: none;
 }
 
+.button--steam {
+  color: #ffffff;
+  border-color: rgba(102, 192, 244, 0.72);
+  background: linear-gradient(135deg, #1b2838, #1a5a7a);
+  box-shadow: 0 12px 30px rgba(27, 105, 145, 0.28);
+}
+
+.button--steam:hover {
+  border-color: #66c0f4;
+  box-shadow: 0 16px 42px rgba(102, 192, 244, 0.3);
+}
+
 .button--quiet {
   color: var(--muted);
   border-color: var(--line);

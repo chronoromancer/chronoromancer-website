@@ -13,6 +13,10 @@ window.CHRONO_SITE_CONFIG = Object.freeze({
     earlyAccess: {
       url: "purchase.html",
       enabled: true
+    },
+    steamWishlist: {
+      url: "https://store.steampowered.com/app/4890730/Chronoromancer/?utm_source=official_website&utm_medium=web&utm_campaign=steam_wishlist&utm_content=homepage_hero",
+      enabled: true
     }
   },
   downloads: {
