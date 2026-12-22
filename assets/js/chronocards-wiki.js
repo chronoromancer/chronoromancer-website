@@ -1,7 +1,7 @@
 /* Isolated Chrono Cards library. No changes to the shared Wiki or game state. */
 (() => {
   'use strict';
-  const TYPES = {Hero:'英雄',Army:'军队',Location:'地点',Action:'行动'};
+  const TYPES = {Hero:'英雄',Army:'军队',Location:'地点',Action:'行动',Equipment:'装备'};
   const EDITIONS = {Regular:'普通',Shiny:'闪卡',Rare:'稀有',Epic:'史诗'};
   const lang = () => document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
   const say = (en,zh) => lang() === 'zh' ? zh : en;
@@ -34,6 +34,7 @@
           if(chosen.soul&&r.soul!==chosen.soul)return false;
           if(chosen.edition&&r.edition!==chosen.edition)return false;
           if(chosen.signature&&!r.signature)return false;
+          if(chosen.restricted&&!r.restricted)return false;
           if(chosen.exclusive&&!r.exclusive)return false;
           return !q||[r.name.en,r.name.zh,r.rules.en,r.rules.zh,r.tags.en,r.tags.zh,r.type,TYPES[r.type]].join(' ').toLocaleLowerCase().includes(q);
         }
@@ -49,7 +50,7 @@
         const art=node('div','chrono-result-art'),image=node('img');image.src=new URL(r.art,siteRoot).href;image.alt=kind==='cards'?r.name[l]:r.name;image.loading='lazy';image.decoding='async';art.append(image);a.append(art);
         const copy=node('div','chrono-result-copy');
         if(kind==='cards'){
-          copy.append(node('span','chrono-result-type',(l==='zh'?TYPES[r.type]:r.type)+' · '+(l==='zh'?EDITIONS[r.edition]:r.edition)+(r.signature?say(' · Signature',' · 专属'):'')));
+          copy.append(node('span','chrono-result-type',(l==='zh'?TYPES[r.type]:r.type)+' · '+(l==='zh'?EDITIONS[r.edition]:r.edition)+(r.signature?say(' · Signature',' · 专属'):'')+(r.restricted?say(' · Restricted',' · 限用'):'')));
           copy.append(node('h3','',r.name[l]));
           if(l==='zh'&&r.name.en!==r.name.zh)copy.append(node('p','chrono-result-alias',r.name.en));
           copy.append(node('p','',r.summary[l]));

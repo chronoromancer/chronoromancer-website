@@ -1,5 +1,5 @@
 {
-  "version": "0.2.7",
+  "version": "0.2.17",
   "opponents": [
     {
       "id": "amelia",
@@ -9,7 +9,7 @@
       "art": "assets/images/wiki/chronocards/d8c5d0c93ca0577b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -24,7 +24,7 @@
       "art": "assets/images/wiki/chronocards/e0b59b12099bf34a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -39,7 +39,7 @@
       "art": "assets/images/wiki/chronocards/c697cb3ea76066f0-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -54,7 +54,7 @@
       "art": "assets/images/wiki/chronocards/83a49be2b43ef870-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -69,7 +69,7 @@
       "art": "assets/images/wiki/chronocards/392913deab040298-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -84,7 +84,7 @@
       "art": "assets/images/wiki/chronocards/459c7b70dd78ea7a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -99,7 +99,7 @@
       "art": "assets/images/wiki/chronocards/6a53ad0dab1ef646-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -114,7 +114,7 @@
       "art": "assets/images/wiki/chronocards/f80175e30f05f94e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -129,7 +129,7 @@
       "art": "assets/images/wiki/chronocards/8a6b6cf93bb5429d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -144,7 +144,7 @@
       "art": "assets/images/wiki/chronocards/605b21ff8d356f52-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -159,7 +159,7 @@
       "art": "assets/images/wiki/chronocards/c683336c65cb55c6-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -174,7 +174,7 @@
       "art": "assets/images/wiki/chronocards/277ef14a20e4214b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -189,7 +189,7 @@
       "art": "assets/images/wiki/chronocards/4cfedf8bfb61cc93-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -204,7 +204,7 @@
       "art": "assets/images/wiki/chronocards/42640925bbb5e2e0-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -219,7 +219,7 @@
       "art": "assets/images/wiki/chronocards/492bb70a2bc286c6-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -234,7 +234,7 @@
       "art": "assets/images/wiki/chronocards/8210b15b32d6399b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -249,7 +249,7 @@
       "art": "assets/images/wiki/chronocards/61f609e9af272550-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -264,7 +264,7 @@
       "art": "assets/images/wiki/chronocards/916b2fbf14cf6165-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -279,7 +279,7 @@
       "art": "assets/images/wiki/chronocards/1c577f9d72b2d47b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -294,7 +294,7 @@
       "art": "assets/images/wiki/chronocards/4cae6545a16edd27-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -309,7 +309,7 @@
       "art": "assets/images/wiki/chronocards/6ffdda4132490e59-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -324,7 +324,7 @@
       "art": "assets/images/wiki/chronocards/2f584721979f9f28-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -339,7 +339,7 @@
       "art": "assets/images/wiki/chronocards/8edf61621ba5b1ba-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -354,7 +354,7 @@
       "art": "assets/images/wiki/chronocards/64291be1b35b40ae-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -369,7 +369,7 @@
       "art": "assets/images/wiki/chronocards/e1a2a95044171415-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -384,7 +384,7 @@
       "art": "assets/images/wiki/chronocards/c9fbdd816969ea5e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -399,7 +399,7 @@
       "art": "assets/images/wiki/chronocards/9ca7c379ac0aa293-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -414,7 +414,7 @@
       "art": "assets/images/wiki/chronocards/0c0f00f4d79f5380-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -429,7 +429,7 @@
       "art": "assets/images/wiki/chronocards/ab3ff0d6ff36a8eb-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -444,7 +444,7 @@
       "art": "assets/images/wiki/chronocards/f8940c6ddf9a1704-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -459,7 +459,7 @@
       "art": "assets/images/wiki/chronocards/ce7cfad4f3f5eafa-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -474,7 +474,7 @@
       "art": "assets/images/wiki/chronocards/fdd5d41569564c09-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -489,7 +489,7 @@
       "art": "assets/images/wiki/chronocards/be687efbcd839214-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -504,7 +504,7 @@
       "art": "assets/images/wiki/chronocards/5fbf926fcfb17613-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -519,7 +519,7 @@
       "art": "assets/images/wiki/chronocards/44a3d17ba5c1283f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -534,7 +534,7 @@
       "art": "assets/images/wiki/chronocards/656b6c426dc4c533-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -549,7 +549,7 @@
       "art": "assets/images/wiki/chronocards/23d26cf0f5baf38d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -564,7 +564,7 @@
       "art": "assets/images/wiki/chronocards/0c07ecd8cd1384f7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -579,7 +579,7 @@
       "art": "assets/images/wiki/chronocards/b116f65dcd107fb4-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -594,7 +594,7 @@
       "art": "assets/images/wiki/chronocards/67985a3a26031278-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -609,7 +609,7 @@
       "art": "assets/images/wiki/chronocards/ea5f2a877b86dc66-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -624,7 +624,7 @@
       "art": "assets/images/wiki/chronocards/32d39037d3bb8820-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -639,7 +639,7 @@
       "art": "assets/images/wiki/chronocards/cf94b3610d0779f7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -654,7 +654,7 @@
       "art": "assets/images/wiki/chronocards/3a00c7972d7495f2-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -669,7 +669,7 @@
       "art": "assets/images/wiki/chronocards/135208acdcc8b88a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -684,7 +684,7 @@
       "art": "assets/images/wiki/chronocards/e95951f4214f7714-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -699,7 +699,7 @@
       "art": "assets/images/wiki/chronocards/ea2e4eadb0f2c59f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -714,7 +714,7 @@
       "art": "assets/images/wiki/chronocards/1beb96afeca884ad-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -729,7 +729,7 @@
       "art": "assets/images/wiki/chronocards/86e8caeda93e8e1c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -744,7 +744,7 @@
       "art": "assets/images/wiki/chronocards/c13e621fd4af76e9-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -759,7 +759,7 @@
       "art": "assets/images/wiki/chronocards/06a42e01b191c354-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -774,7 +774,7 @@
       "art": "assets/images/wiki/chronocards/e02dae107769e84c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -789,7 +789,7 @@
       "art": "assets/images/wiki/chronocards/5bdb9cff418d0094-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -804,7 +804,7 @@
       "art": "assets/images/wiki/chronocards/5c439e3e34612081-sm.webp",
       "access": {
         "en": "Normal access; no Friend requirement; no relationship rewards",
-        "zh": "正常进入即可；不要求朋友关系；无关系奖励"
+        "zh": "能正常进入对方所在地点即可；无需达到「朋友」关系，对局不增加关系点数"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -819,7 +819,7 @@
       "art": "assets/images/wiki/chronocards/97ae600014f2908f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -834,7 +834,7 @@
       "art": "assets/images/wiki/chronocards/e4c52b6f0e9750cc-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -849,7 +849,7 @@
       "art": "assets/images/wiki/chronocards/42803281808f2fe7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -864,7 +864,7 @@
       "art": "assets/images/wiki/chronocards/6d28f425df683cdf-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -879,7 +879,7 @@
       "art": "assets/images/wiki/chronocards/416f148fd77f043c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -894,7 +894,7 @@
       "art": "assets/images/wiki/chronocards/d51b5766be9399d8-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -909,7 +909,7 @@
       "art": "assets/images/wiki/chronocards/1ca6f717fc9de858-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -924,7 +924,7 @@
       "art": "assets/images/wiki/chronocards/b295dbb2aff3ca0b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -939,7 +939,7 @@
       "art": "assets/images/wiki/chronocards/a5abf77d631e88b2-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -954,7 +954,7 @@
       "art": "assets/images/wiki/chronocards/0401405f73e2cda4-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -969,7 +969,7 @@
       "art": "assets/images/wiki/chronocards/ee705c962e0a99ae-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -984,7 +984,7 @@
       "art": "assets/images/wiki/chronocards/39b794098bba86f5-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -999,7 +999,7 @@
       "art": "assets/images/wiki/chronocards/ea9025f2f965e5da-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1014,7 +1014,7 @@
       "art": "assets/images/wiki/chronocards/5fcefbb986a537db-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1029,7 +1029,7 @@
       "art": "assets/images/wiki/chronocards/3fc55bf22357baad-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1044,7 +1044,7 @@
       "art": "assets/images/wiki/chronocards/c6df5be9e83fe017-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1059,7 +1059,7 @@
       "art": "assets/images/wiki/chronocards/caff9dffd271778b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -1074,7 +1074,7 @@
       "art": "assets/images/wiki/chronocards/72a3c7c77ff84cd6-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1089,7 +1089,7 @@
       "art": "assets/images/wiki/chronocards/2b54f0f7729b6326-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1104,7 +1104,7 @@
       "art": "assets/images/wiki/chronocards/d321994d892d8687-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -1119,7 +1119,7 @@
       "art": "assets/images/wiki/chronocards/4b0f9a1d5b32c3df-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1134,7 +1134,7 @@
       "art": "assets/images/wiki/chronocards/da2a649c72bfb42c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1149,7 +1149,7 @@
       "art": "assets/images/wiki/chronocards/3f7eae00f339c883-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1164,7 +1164,7 @@
       "art": "assets/images/wiki/chronocards/6fd13462a42ec523-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1179,7 +1179,7 @@
       "art": "assets/images/wiki/chronocards/dcc3400b8e462d11-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1194,7 +1194,7 @@
       "art": "assets/images/wiki/chronocards/18a785a0596cc2f8-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1209,7 +1209,7 @@
       "art": "assets/images/wiki/chronocards/a41212c42e5e3e2d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1224,7 +1224,7 @@
       "art": "assets/images/wiki/chronocards/bed10e1537e168f0-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1239,7 +1239,7 @@
       "art": "assets/images/wiki/chronocards/e86d17200ce9fc84-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1254,7 +1254,7 @@
       "art": "assets/images/wiki/chronocards/19effc467b888dbb-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -1269,7 +1269,7 @@
       "art": "assets/images/wiki/chronocards/115c3d912e35a622-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1284,7 +1284,7 @@
       "art": "assets/images/wiki/chronocards/399abe329cf82c68-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1299,7 +1299,7 @@
       "art": "assets/images/wiki/chronocards/95e165b43a85ebe9-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1314,7 +1314,7 @@
       "art": "assets/images/wiki/chronocards/00a4f43756865c04-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1329,7 +1329,7 @@
       "art": "assets/images/wiki/chronocards/baf7d9656c13285d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1344,7 +1344,7 @@
       "art": "assets/images/wiki/chronocards/aa6043f3fbf5ab08-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1359,7 +1359,7 @@
       "art": "assets/images/wiki/chronocards/0f62e6758bcfe370-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1374,7 +1374,7 @@
       "art": "assets/images/wiki/chronocards/5199ca6762477fd4-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1389,7 +1389,7 @@
       "art": "assets/images/wiki/chronocards/c42340516c67cd20-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1404,7 +1404,7 @@
       "art": "assets/images/wiki/chronocards/74fd56fc8c4c7aa3-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -1419,7 +1419,7 @@
       "art": "assets/images/wiki/chronocards/f4469108088f567d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1434,7 +1434,7 @@
       "art": "assets/images/wiki/chronocards/1cf18de2e33b235d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1449,7 +1449,7 @@
       "art": "assets/images/wiki/chronocards/a9561c74a98650d7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1464,7 +1464,7 @@
       "art": "assets/images/wiki/chronocards/344ffa3ece2fbcb2-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1479,7 +1479,7 @@
       "art": "assets/images/wiki/chronocards/d81dc3c626da8d3f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1494,7 +1494,7 @@
       "art": "assets/images/wiki/chronocards/3a192cfa8a7c8664-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1509,7 +1509,7 @@
       "art": "assets/images/wiki/chronocards/f34830317cd3add1-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -1524,7 +1524,7 @@
       "art": "assets/images/wiki/chronocards/977bdc1578180af7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -1539,7 +1539,7 @@
       "art": "assets/images/wiki/chronocards/1074abcb1b9a57ac-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1554,7 +1554,7 @@
       "art": "assets/images/wiki/chronocards/db6d35e95f3b0d0a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1569,7 +1569,7 @@
       "art": "assets/images/wiki/chronocards/0b788946bceb3c2d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1584,7 +1584,7 @@
       "art": "assets/images/wiki/chronocards/95f68747ff296d54-sm.webp",
       "access": {
         "en": "Introduction complete; Friend or higher",
-        "zh": "完成初见；朋友或以上"
+        "zh": "完成初见，达到「朋友」或更高关系"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -1599,7 +1599,7 @@
       "art": "assets/images/wiki/chronocards/ad65e1257e758409-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1614,7 +1614,7 @@
       "art": "assets/images/wiki/chronocards/9234c4f1c4fca99c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1629,7 +1629,7 @@
       "art": "assets/images/wiki/chronocards/77ac1ebb840cfdd3-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1644,7 +1644,7 @@
       "art": "assets/images/wiki/chronocards/4c94ddccef55b5e9-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -1659,7 +1659,7 @@
       "art": "assets/images/wiki/chronocards/4f3ca0c63a0062f4-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1674,7 +1674,7 @@
       "art": "assets/images/wiki/chronocards/5da22ce2af07195c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1689,7 +1689,7 @@
       "art": "assets/images/wiki/chronocards/dfedc678f893905e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1704,7 +1704,7 @@
       "art": "assets/images/wiki/chronocards/91fe01ee27abd478-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1719,7 +1719,7 @@
       "art": "assets/images/wiki/chronocards/7d76c57d1973029a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1734,7 +1734,7 @@
       "art": "assets/images/wiki/chronocards/cc74190727afe793-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1749,7 +1749,7 @@
       "art": "assets/images/wiki/chronocards/9897d59f92890df6-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1764,7 +1764,7 @@
       "art": "assets/images/wiki/chronocards/3a0628f7467d6d4b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -1779,7 +1779,7 @@
       "art": "assets/images/wiki/chronocards/11f7a1e71779a060-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -1794,7 +1794,7 @@
       "art": "assets/images/wiki/chronocards/ac9d1753785bc311-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -1809,7 +1809,7 @@
       "art": "assets/images/wiki/chronocards/0ee7b5fc596cb29d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1824,7 +1824,7 @@
       "art": "assets/images/wiki/chronocards/026af7b94c8ab901-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1839,7 +1839,7 @@
       "art": "assets/images/wiki/chronocards/f691c80bdcda71d0-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1854,7 +1854,7 @@
       "art": "assets/images/wiki/chronocards/a87e489e8b0b2cd9-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1869,7 +1869,7 @@
       "art": "assets/images/wiki/chronocards/1c919f6695153aea-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1884,7 +1884,7 @@
       "art": "assets/images/wiki/chronocards/670dbd81f2682421-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -1899,7 +1899,7 @@
       "art": "assets/images/wiki/chronocards/da4c4639af1c433a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -1914,7 +1914,7 @@
       "art": "assets/images/wiki/chronocards/2ba83eb199fe26e7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -1929,7 +1929,7 @@
       "art": "assets/images/wiki/chronocards/2e437a51f2894cab-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1944,7 +1944,7 @@
       "art": "assets/images/wiki/chronocards/e68e43b4c7b80b65-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1959,7 +1959,7 @@
       "art": "assets/images/wiki/chronocards/3e24b11940ef182f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1974,7 +1974,7 @@
       "art": "assets/images/wiki/chronocards/bf2fb255e6899469-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -1989,7 +1989,7 @@
       "art": "assets/images/wiki/chronocards/d44a86bc3de2161c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2004,7 +2004,7 @@
       "art": "assets/images/wiki/chronocards/142cfe34d2adf3d4-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2019,7 +2019,7 @@
       "art": "assets/images/wiki/chronocards/34d42735799d60ee-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2034,7 +2034,7 @@
       "art": "assets/images/wiki/chronocards/70b367de47c8185e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2049,7 +2049,7 @@
       "art": "assets/images/wiki/chronocards/125910e3382c9d60-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2064,7 +2064,7 @@
       "art": "assets/images/wiki/chronocards/69790953cdb7ee4a-sm.webp",
       "access": {
         "en": "Normal access; no Friend requirement; no relationship rewards",
-        "zh": "正常进入即可；不要求朋友关系；无关系奖励"
+        "zh": "能正常进入对方所在地点即可；无需达到「朋友」关系，对局不增加关系点数"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2079,7 +2079,7 @@
       "art": "assets/images/wiki/chronocards/4e9261e5ace5f306-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2094,7 +2094,7 @@
       "art": "assets/images/wiki/chronocards/92290f4317bfe22f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2109,7 +2109,7 @@
       "art": "assets/images/wiki/chronocards/0036d19a24875620-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2124,7 +2124,7 @@
       "art": "assets/images/wiki/chronocards/77edf633571b4746-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2139,7 +2139,7 @@
       "art": "assets/images/wiki/chronocards/9f1ac30330c422ae-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2154,7 +2154,7 @@
       "art": "assets/images/wiki/chronocards/7476d64b8819fdee-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2169,7 +2169,7 @@
       "art": "assets/images/wiki/chronocards/5e9e80d6b438a1d8-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Innovation · +2 Technology",
@@ -2184,7 +2184,7 @@
       "art": "assets/images/wiki/chronocards/172a0a6472b60c0f-sm.webp",
       "access": {
         "en": "Halloween mod, Friend or higher; normal access",
-        "zh": "万圣节模组、朋友或以上；仍需正常进入"
+        "zh": "启用万圣节模组，达到「朋友」或更高关系，并能正常进入对应地点"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
@@ -2199,7 +2199,7 @@
       "art": "assets/images/wiki/chronocards/6d4730156496dc42-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2214,7 +2214,7 @@
       "art": "assets/images/wiki/chronocards/d7849ad4ae0466da-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2229,7 +2229,7 @@
       "art": "assets/images/wiki/chronocards/d1bd5af1c7dc7397-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2244,7 +2244,7 @@
       "art": "assets/images/wiki/chronocards/a1c3187994e2c9ea-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2259,7 +2259,7 @@
       "art": "assets/images/wiki/chronocards/fc4484d1046a9c91-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2274,7 +2274,7 @@
       "art": "assets/images/wiki/chronocards/29434a45f70b6498-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2289,7 +2289,7 @@
       "art": "assets/images/wiki/chronocards/e16e2fa15c761e21-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -2304,7 +2304,7 @@
       "art": "assets/images/wiki/chronocards/803efb3a8e0abb63-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2319,7 +2319,7 @@
       "art": "assets/images/wiki/chronocards/99cbeadc6b87c22e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2334,7 +2334,7 @@
       "art": "assets/images/wiki/chronocards/85b864e8d1cd3a1d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2349,7 +2349,7 @@
       "art": "assets/images/wiki/chronocards/65404ee5c8b282c7-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2364,7 +2364,7 @@
       "art": "assets/images/wiki/chronocards/589fb7f5620ff36c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2379,7 +2379,7 @@
       "art": "assets/images/wiki/chronocards/7b6f31aa716b4888-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2394,7 +2394,7 @@
       "art": "assets/images/wiki/chronocards/79e1fc4667a7701e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Cyber Elite · +1 Housing / +1 Technology",
@@ -2409,7 +2409,7 @@
       "art": "assets/images/wiki/chronocards/ac4da00736362734-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",
@@ -2424,7 +2424,7 @@
       "art": "assets/images/wiki/chronocards/68962c30022e6204-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2439,7 +2439,7 @@
       "art": "assets/images/wiki/chronocards/c20909e146b7617b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2454,7 +2454,7 @@
       "art": "assets/images/wiki/chronocards/fea23e61bdabd95d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2469,7 +2469,7 @@
       "art": "assets/images/wiki/chronocards/68575b8ef231ca0b-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2484,7 +2484,7 @@
       "art": "assets/images/wiki/chronocards/7056924515c9d05e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2499,7 +2499,7 @@
       "art": "assets/images/wiki/chronocards/37440d81ad534711-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2514,7 +2514,7 @@
       "art": "assets/images/wiki/chronocards/708453dfc48ae303-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Skirmish · +1 Barracks / +1 Energy",
@@ -2529,7 +2529,7 @@
       "art": "assets/images/wiki/chronocards/1b5d20c8d06e4a37-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Innovation · +2 Technology",
@@ -2544,7 +2544,7 @@
       "art": "assets/images/wiki/chronocards/ac2dee73cad0a627-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2559,7 +2559,7 @@
       "art": "assets/images/wiki/chronocards/f16e4dd109b1cbfb-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2574,7 +2574,7 @@
       "art": "assets/images/wiki/chronocards/c3931245ed5bd800-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2589,7 +2589,7 @@
       "art": "assets/images/wiki/chronocards/ba366711fed6a0b3-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2604,7 +2604,7 @@
       "art": "assets/images/wiki/chronocards/d89a5ee82543939e-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2619,7 +2619,7 @@
       "art": "assets/images/wiki/chronocards/c2937973deacb8bc-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2634,7 +2634,7 @@
       "art": "assets/images/wiki/chronocards/1cbcf4d3cef1ce22-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Royal Court · +2 Housing",
@@ -2649,7 +2649,7 @@
       "art": "assets/images/wiki/chronocards/6c0892f612248f93-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Spellcraft · +2 Energy",
@@ -2664,7 +2664,7 @@
       "art": "assets/images/wiki/profiles/vixen.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2679,11 +2679,26 @@
       "art": "assets/images/wiki/chronocards/0bd6e2a5de35399a-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
         "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chrono_cards_celia",
+      "name": "Celia Vale",
+      "href": "opponents/chrono-cards-celia.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/1878c9172cd08737-sm.webp",
+      "access": {
+        "en": "A Night Off completed; normal room access; no Friend requirement",
+        "zh": "完成《歇一晚》，并能进入对应牌室；无需达到「朋友」关系"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
       }
     },
     {
@@ -2694,11 +2709,41 @@
       "art": "assets/images/wiki/chronocards/9e55af102c10e2f3-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Warband · +1 Barracks / +1 Housing",
         "zh": "战团 · +1 兵营 / +1 住房"
+      }
+    },
+    {
+      "id": "chrono_cards_garran",
+      "name": "Garran Holt",
+      "href": "opponents/chrono-cards-garran.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/9e621d7aecfb48c7-sm.webp",
+      "access": {
+        "en": "A Night Off completed; normal room access; no Friend requirement",
+        "zh": "完成《歇一晚》，并能进入对应牌室；无需达到「朋友」关系"
+      },
+      "theme": {
+        "en": "Bastion · +2 Barracks",
+        "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chrono_cards_iona",
+      "name": "Iona Serrin",
+      "href": "opponents/chrono-cards-iona.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/1e9bb79d6116f5b7-sm.webp",
+      "access": {
+        "en": "A Night Off completed; normal room access; no Friend requirement",
+        "zh": "完成《歇一晚》，并能进入对应牌室；无需达到「朋友」关系"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
       }
     },
     {
@@ -2709,11 +2754,41 @@
       "art": "assets/images/wiki/chronocards/d5f226a2c25acd9c-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
         "zh": "壁垒 · +2 兵营"
+      }
+    },
+    {
+      "id": "chrono_cards_orson",
+      "name": "Orson Wren",
+      "href": "opponents/chrono-cards-orson.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/b50888488526583e-sm.webp",
+      "access": {
+        "en": "A Night Off completed; normal room access; no Friend requirement",
+        "zh": "完成《歇一晚》，并能进入对应牌室；无需达到「朋友」关系"
+      },
+      "theme": {
+        "en": "Royal Court · +2 Housing",
+        "zh": "王室宫廷 · +2 住房"
+      }
+    },
+    {
+      "id": "chrono_cards_sable",
+      "name": "Sable Venn",
+      "href": "opponents/chrono-cards-sable.html",
+      "tier": 10,
+      "art": "assets/images/wiki/chronocards/0ff088cadf021cf8-sm.webp",
+      "access": {
+        "en": "A Night Off completed; normal room access; no Friend requirement",
+        "zh": "完成《歇一晚》，并能进入对应牌室；无需达到「朋友」关系"
+      },
+      "theme": {
+        "en": "Warband · +1 Barracks / +1 Housing",
+        "zh": "战团 · +1 兵营 / +1 住房"
       }
     },
     {
@@ -2724,7 +2799,7 @@
       "art": "assets/images/wiki/chronocards/a792c15090b56d8d-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Bastion · +2 Barracks",
@@ -2739,7 +2814,7 @@
       "art": "assets/images/wiki/chronocards/7884856690ec4e8f-sm.webp",
       "access": {
         "en": "Friend or higher; normal location and schedule",
-        "zh": "朋友或以上；按正常地点与日程出现"
+        "zh": "达到「朋友」或更高关系；在对方正常出现的地点与时段挑战"
       },
       "theme": {
         "en": "Mechanized · +1 Barracks / +1 Technology",

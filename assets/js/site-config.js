@@ -1,6 +1,6 @@
 window.CHRONO_SITE_CONFIG = Object.freeze({
-  release: "V1.2 CHRISTMAS",
-  promotionRelease: "V1.2 CHRISTMAS",
+  release: "V1.2.5 CHRISTMAS",
+  promotionRelease: "V1.2.5 CHRISTMAS",
   store: {
     purchaseOptions: {
       url: "purchase.html",
@@ -33,38 +33,38 @@ window.CHRONO_SITE_CONFIG = Object.freeze({
       enabled: true
     },
     directWin: {
-      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2_CHRISTMAS-win.zip",
+      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2.5_CHRISTMAS-win.zip",
       enabled: true
     },
     directPc: {
-      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2_CHRISTMAS-pc.zip",
+      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2.5_CHRISTMAS-pc.zip",
       enabled: true
     },
     directMac: {
-      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2_CHRISTMAS-mac.zip",
+      url: "https://downloads.chronoromancergame.com/Chronoromancer-V1.2.5_CHRISTMAS-mac.zip",
       enabled: true
     },
     directAndroid: {
-      url: "https://downloads.chronoromancergame.com/com.chronoromancer.game-1.0-1796489872-release.apk",
+      url: "https://downloads.chronoromancergame.com/com.chronoromancer.game-2-1797940337-release.apk",
       enabled: true
     },
     torrentPc: {
-      url: "assets/downloads/torrents/chronoromancer-v1.2-christmas-pc-windows-linux.torrent",
-      magnet: "magnet:?xt=urn:btih:340d2f8544acf40b83998c6050ab24a9447392d1&dn=Chronoromancer-V1.2_CHRISTMAS-pc.zip&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2FChronoromancer-V1.2_CHRISTMAS-pc.zip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
+      url: "assets/downloads/torrents/chronoromancer-v1.2.5-christmas-pc-windows-linux.torrent",
+      magnet: "magnet:?xt=urn:btih:eb7b726863e46e1e130f09acf4df4f6dc644bcd9&dn=Chronoromancer-V1.2.5_CHRISTMAS-pc.zip&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2FChronoromancer-V1.2.5_CHRISTMAS-pc.zip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
       enabled: true
     },
     torrentMac: {
-      url: "assets/downloads/torrents/chronoromancer-v1.2-christmas-macos.torrent",
-      magnet: "magnet:?xt=urn:btih:a4e468dfbb69833232747d76eb19d958eebe36a9&dn=Chronoromancer-V1.2_CHRISTMAS-mac.zip&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2FChronoromancer-V1.2_CHRISTMAS-mac.zip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
+      url: "assets/downloads/torrents/chronoromancer-v1.2.5-christmas-macos.torrent",
+      magnet: "magnet:?xt=urn:btih:e98cf9906c9cebd5fa2c462d1dfc5fe93d8952ed&dn=Chronoromancer-V1.2.5_CHRISTMAS-mac.zip&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2FChronoromancer-V1.2.5_CHRISTMAS-mac.zip&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
       enabled: true
     },
     torrentAndroid: {
-      url: "assets/downloads/torrents/chronoromancer-v1.2-christmas-android.torrent",
-      magnet: "magnet:?xt=urn:btih:1010d37d0d709a668066089060d57db40e00c922&dn=com.chronoromancer.game-1.0-1796489872-release.apk&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2Fcom.chronoromancer.game-1.0-1796489872-release.apk&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
+      url: "assets/downloads/torrents/chronoromancer-v1.2.5-christmas-android.torrent",
+      magnet: "magnet:?xt=urn:btih:5b9cf8ca74f02ca6b8cf72b61842ea8433ad78ea&dn=com.chronoromancer.game-2-1797940337-release.apk&ws=https%3A%2F%2Fdownloads.chronoromancergame.com%2Fcom.chronoromancer.game-2-1797940337-release.apk&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce",
       enabled: true
     },
     torrentChecksums: {
-      url: "assets/downloads/torrents/chronoromancer-v1.2-christmas-sha256sums.txt",
+      url: "assets/downloads/torrents/chronoromancer-v1.2.5-christmas-sha256sums.txt",
       enabled: true
     }
   },

@@ -8159,15 +8159,15 @@
       "title_zh": "Chrono Cards 卡牌模组",
       "category": "Game Systems",
       "source_type": "editorial",
-      "reviewed_at": "2026-12-06",
-      "verified_game_version": "Chrono Cards v0.2.7",
+      "reviewed_at": "2026-12-22",
+      "verified_game_version": "Chrono Cards v0.2.17",
       "image_count": 6,
       "screenshot_count": 0,
       "asset_directories": [
         "chronocards"
       ],
-      "summary_en": "Learn the rules, build decks and explore all 1,390 cards and 183 NPC opponents.",
-      "summary_zh": "查清规则、组建牌组，逐张查看 1,390 张卡牌与 183 名 NPC 对手。",
+      "summary_en": "Learn the rules, build decks and explore all 1,498 cards and 188 NPC opponents.",
+      "summary_zh": "查清规则、组建牌组，逐张查看 1,498 张卡牌与 188 名 NPC 对手。",
       "search_terms": [
         "chronocards",
         "chrono cards",
